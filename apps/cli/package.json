@@ -41,7 +41,7 @@
     "dotenv": "^16",
     "inquirer": "^13.0.2",
     "log-update": "^8.0.0",
-    "minimatch": "^10.2.6",
+    "minimatch": "^11.0.10",
     "open": "^11.0.0",
     "semver": "^7.7.4",
     "slug": "^11.0.0",
